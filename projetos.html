@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos | Meu primeiro site</title>
+
+    <!--google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function mudaFoto(foto) {
+            document.getElementById("icone1").src = foto;
+            document.getElementById("icone2").src = foto;
+            document.getElementById("icone3").src = foto;
+        }
+    </script>
+</head>
+<body>
+
+    <!-- MENU -->
+    <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero hero-projetos">
+        <div class="hero-content">
+            <h1>Meus Projetos</h1>
+            <p>Aqui estão alguns projetos desenvolvidos durante meus estudos,
+             com foco em layout, responsividade e organização de código.</p>
+        </div>
+    </header>
+
+    <!-- LISTA DE PROJETOS -->
+    <main>
+        <section class="projetos">
+
+            <div class="projeto">
+                <img id="icone1" src="img/projeto1.jfif" alt="Projeto site simples">
+                <h3>Portfólio Pessoal</h3>
+                <p>Projeto desenvolvido para praticar HTML semântico, Flexbox
+                e adaptação para dispositivos móveis..</p>
+                <a href="projeto1.html" class="btn-projeto">Ver projeto</a>
+                
+            </div>
+
+            <div class="projeto">
+                <img id="icone2" src="img/projeto2.jfif" alt="Projeto layout moderno">
+                <h3>Layout Moderno</h3>
+                <p>Página com layout moderno usando Flexbox e Grid.</p>
+                <a href="projeto2.html" class="btn-projeto">Ver projeto</a>
+            </div>
+
+            <div class="projeto">
+                <img id="icone3" src="img/projeto3.jfif" alt="Projeto landing page">
+                <h3>Landing Page Responsiva</h3>
+                <p>Projeto criado para treinar estruturação de páginas,
+                responsividade e estilização utilizando CSS moderno.</p>
+                <a href="projeto3.html" class="btn-projeto">Ver projeto</a>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>&copy; 2025 • Desenvolvido por Arthur • Portfólio Front-End</p>
+    </footer>
+
+</body>
+</html>
